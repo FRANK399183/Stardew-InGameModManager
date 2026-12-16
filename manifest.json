@@ -1,0 +1,11 @@
+{
+  "Name": "In-Game Mod Manager (游戏内Mod开关管理器)",
+  "Author": "FRANK399183",
+  "Version": "1.0.0",
+  "Description": "在星露谷游戏内按 F8 可视化开关所有 Mod，带前置依赖防呆、退出自动应用与一键重启。",
+  "UniqueID": "Frank.InGameModManager",
+  "EntryDll": "InGameModManager.dll",
+  "MinimumApiVersion": "4.0.0",
+  "MinimumGameVersion": "1.6.0",
+  "UpdateKeys": []
+}

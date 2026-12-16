@@ -1,0 +1,19 @@
+# Build artifacts
+bin/
+obj/
+*.dll
+*.pdb
+*.exe
+
+# Local runtime state & user customization
+config.json
+pending_toggles.json
+last_apply.log
+mod_names_zh.json
+
+# IDE & OS metadata
+.vs/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
